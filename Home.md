@@ -12,4 +12,5 @@ tunggu ya belajar selanjutnya
 * adventure game
 ### bonus 
 menampilkan informasi CPU menggunakan psuntil di python
+
 jika bagi yang belum tau Psutil digunakan untuk melacak berbagai pemanfaatan sumber daya dalam sistem. Penggunaan sumber daya seperti CPU, memori, disk, jaringan, sensor dapat dipantau. Oleh karena itu, library ini digunakan untuk pemantauan sistem, pembuatan profil, membatasi sumber daya proses dan pengelolaan proses yang berjalan. Psutil didukung dalam Python versi 2.6, 2.7 dan 3.4+.
