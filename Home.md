@@ -10,3 +10,5 @@ tunggu ya belajar selanjutnya
 * bikin website simple menggunakan flask
 * web scraping
 * adventure game
+### bonus 
+menampilkan informasi CPU menggunakan psuntil di python
