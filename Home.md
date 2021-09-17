@@ -11,7 +11,7 @@ tunggu ya belajar selanjutnya
 
   pastikan saat menggunakan flask virtualenv aktif
 
-[tutorial install flask & cara menjalankan](https://bocutokyorpp.blogspot.com/2021/09/tutorial-install-flask.html)
+* [tutorial install flask & cara menjalankan](https://bocutokyorpp.blogspot.com/2021/09/tutorial-install-flask.html)
 * web scraping
 * adventure game
 ### bonus 
