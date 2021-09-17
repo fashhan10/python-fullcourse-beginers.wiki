@@ -8,6 +8,8 @@ tunggu ya belajar selanjutnya
 * [password generator](https://github.com/fashhan10/python-fullcourse-beginers/blob/master/password_generator.py)
 * [tic tac toe](https://github.com/fashhan10/python-fullcourse-beginers/blob/master/tic_tac_toe.py)
 * bikin website simple menggunakan flask
+  pastikan env aktif saat menggunakan flask
+  installasi flask bisa lihat di [installasi flask ](linkke blog)
 * web scraping
 * adventure game
 ### bonus 
